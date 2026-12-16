@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 2 problems · 0 labs · 0 math · 1 intuition
+**4** solved · 3 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-12-07 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-16 | [solution](problems/0016-feature-scaling-implementation) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-14 | [solution](problems/0024-single-neuron) |
 
 ## Intuition
